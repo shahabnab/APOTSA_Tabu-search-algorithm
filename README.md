@@ -1,6 +1,4 @@
-from pathlib import Path
-
-readme = r"""# APOTSA: Anchor Placement Optimisation Using Discrete Tabu Search
+# APOTSA: Anchor Placement Optimisation Using Discrete Tabu Search
 
 Python implementation of **APOTSA**, an anchor-placement optimisation method for area-based indoor localisation using a discrete Tabu Search algorithm.
 
